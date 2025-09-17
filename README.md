@@ -285,3 +285,4 @@ detailed explanations, cool features, and exercises to boost your skills. Give i
 <a href="https://jsm.dev/rn25-jsm" target="_blank">
    <img src="assets/readme/jsmpro.webp" alt="Project Banner">
 </a>
+# native-movies-app
