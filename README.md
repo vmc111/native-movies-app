@@ -286,3 +286,4 @@ detailed explanations, cool features, and exercises to boost your skills. Give i
    <img src="assets/readme/jsmpro.webp" alt="Project Banner">
 </a>
 # native-movies-app
+# native-movies-app
